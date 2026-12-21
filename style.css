@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px 30px;
+
+}
+
+.page-title{
+    margin: 0 0 6px 0;
+    font-size: 16px;
+}
+
+.page-line{
+    border: none;
+    border-top: 3px solid #222;
+}
+
+.box{
+    width: 480px;
+    border: 1px solid #ccc;
+    padding: 14px;
+}
+
+.box h2{
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.input, select {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #154520;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 11px;
+}
+
+th, td{
+    border: 1px solid #ddd;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+th{
+    background-color: #f3f3f3;
+}
+
+td button{
+    width: 24px;
+    height: 22px;
+    padding: 0;
+    margin-right: 3px;
+    
+}

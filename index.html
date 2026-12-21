@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Membership</title>
+    
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="box">
+        <h2>Gym Membership Management</h2>
+
+        <form id="memberForm">
+         <input type="number" id="memberId" placeholder="Memmber ID" required>
+         <input type="text" id="memberName" placeholder="Memmber Name" required>
+         <input type="number" id="memberAge" placeholder="Memmber Age" required>
+         <select id="memberGender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+         </select>
+         <button type="submit" id="addBtn">Add Member</button>
+         <button type="button" id="updateBtn" style="display: none;">Update Member</button>
+
+         </form>
+
+         <table id="memberTable">
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Age</th><th>Gender</th><th>Actions</th></tr>
+            </thead>
+            <tbody></tbody>
+         </table>
+     </div>
+
+     <script type="text/javascript" src="script.js"></script>
+
+
+</body>
+</html>
